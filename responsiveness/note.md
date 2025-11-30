@@ -19,8 +19,8 @@
 
 📦 Recommended breakpoint system (modern & simple) - Here’s a set of battle-tested breakpoints (based on Tailwind, Bootstrap, and responsive patterns):
 
+```css
     /* Small phones */
-
 @media (max-width: 30rem) { /_ 480px _/ }
 
     /* Regular phones */
@@ -42,6 +42,7 @@
     /* Large screens */
 
 @media (max-width: 90rem) { /_ 1440px _/ }
+```
 
 ## Why Relative Units for Breakpoints
 
